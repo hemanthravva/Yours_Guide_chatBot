@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Yours_Guide</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="brand">
+                <span class="pin">📍</span>
+                <span class="title">Yours_Guide</span>
+            </div>
+            <div class="controls-area">
+                <div class="mode-select">
+                    <label for="mode">Mode</label>
+                    <select id="mode">
+                        <option value="driving" selected>Driving</option>
+                        <option value="walking">Walking</option>
+                        <option value="bicycling">Bicycling</option>
+                        <option value="transit">Train</option>
+                    </select>
+                </div>
+                <button id="new-chat-btn" class="new-chat-btn">New Chat</button>
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="theme-toggle">
+                        <input type="checkbox" id="theme-toggle" />
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main id="chat-box" class="chat-box">
+            <div class="bot-message">
+                <div class="message-text">
+                    I'm Your Personal Guide.. How can i Help You Today
+                </div>
+            </div>
+
+            <div class="panel">
+                <input id="origin" placeholder="From (e.g :Hyderabad )" />
+                <input id="destination" placeholder="Destination (e.g : Bangalore )" />
+                <button id="go-btn" class="solid">Get route</button>
+            </div>
+        </main>
+
+        <footer class="chat-input">
+            <input type="text" id="user-input" placeholder="Ask Help .. If You Stuck" />
+            <button id="send-btn">Send</button>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
